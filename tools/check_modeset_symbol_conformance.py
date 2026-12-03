@@ -52,6 +52,10 @@ def run(*args: str) -> str:
 
 @contextmanager
 def uncompressed_ko(path: Path) -> Iterator[Path]:
+    # DKMS installs modules under a symlink (updates/dkms/<name>.ko.zst ->
+    # /var/lib/dkms/...); zstd refuses to read through a symlink, so hand
+    # the decompressor the resolved path.
+    path = path.resolve()
     suffix = path.suffix
     if suffix not in (".zst", ".xz", ".gz"):
         yield path
