@@ -5497,6 +5497,7 @@ impl<const N: usize, A: RmAlloc> Objects for Bound<'_, N, A> {
                 | 0x9067
                 | 0x902d
                 | 0x9072
+                | 0x9096
                 | 0xa140
                 | 0xc46f
                 | 0xc56f
@@ -5610,7 +5611,6 @@ impl<const N: usize, A: RmAlloc> Objects for Bound<'_, N, A> {
             | CLASS_SEMAPHORE_SURFACE
             | 0x70
             | 0xfe
-            | 0x9096
             | 0x90e0
             | 0x90e1
             | 0x90e7
