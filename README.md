@@ -331,3 +331,7 @@ an earlier note claiming otherwise was sampled during model load).
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=QuixiAI/nvdriver&type=Date" />
  </picture>
 </a>
+
+## License
+
+Qompass-authored additions and modifications in this repository are licensed under the Apache License, Version 2.0 (see [LICENSE-APACHE-2.0.txt](LICENSE-APACHE-2.0.txt)). The upstream licence is preserved in [LICENSE](LICENSE) and continues to apply to the upstream code.
